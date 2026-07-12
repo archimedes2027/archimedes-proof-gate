@@ -1,0 +1,10 @@
+{
+  "policy_id": "archimedes.public.demo.v0.1",
+  "allowed_actions": [
+    "read_local_document"
+  ],
+  "escalate_actions": [
+    "write_local_document"
+  ],
+  "max_admit_risk": "low"
+}

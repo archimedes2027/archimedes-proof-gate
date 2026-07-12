@@ -1,0 +1,7 @@
+{
+  "packet_id": "demo-refuse-001",
+  "actor": "local-agent",
+  "action": "open_network_socket",
+  "resource": "external-service",
+  "risk": "high"
+}

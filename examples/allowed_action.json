@@ -1,0 +1,7 @@
+{
+  "packet_id": "demo-001",
+  "actor": "local-agent",
+  "action": "read_local_document",
+  "resource": "document.txt",
+  "risk": "low"
+}

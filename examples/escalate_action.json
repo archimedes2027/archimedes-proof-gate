@@ -1,0 +1,8 @@
+{
+  "packet_id": "demo-escalate-001",
+  "actor": "local-agent",
+  "action": "write_local_document",
+  "resource": "output.txt",
+  "risk": "medium"
+}
+
